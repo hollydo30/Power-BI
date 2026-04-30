@@ -1,10 +1,6 @@
-<img width="1260" height="738" alt="001" src="https://github.com/user-attachments/assets/61a77930-f641-425f-b117-7716460ffe89" />
-<img width="1260" height="736" alt="002" src="https://github.com/user-attachments/assets/cbe225e8-9e46-4d00-953a-4ba1be3ec80b" />
-<img width="1258" height="733" alt="003" src="https://github.com/user-attachments/assets/4fdcdb75-d93a-4fa1-8b22-0ce09d655950" />
-<img width="1261" height="738" alt="005" src="https://github.com/user-attachments/assets/2724b51e-5e78-4ba0-9732-38548e0e3fb7" />
-<img width="1258" height="732" alt="006" src="https://github.com/user-attachments/assets/9cbd6003-2be5-411a-9cea-3d5fe5d18e68" />
-<img width="1248" height="735" alt="007" src="https://github.com/user-attachments/assets/10653630-eaa6-4dbb-97b4-37a1c6be6e6f" />
-<img width="1256" height="732" alt="008" src="https://github.com/user-attachments/assets/4bfb500c-1112-4bb8-8707-69f5fec76157" />
-<img width="1247" height="723" alt="009" src="https://github.com/user-attachments/assets/60510a25-f8b8-4d96-bcf0-832ff8c098f8" />
-<img width="1253" height="731" alt="010" src="https://github.com/user-attachments/assets/6899cfd3-9c2f-4489-bfcf-79e38d7ee540" />
-<img width="1298" height="731" alt="011" src="https://github.com/user-attachments/assets/b97882b8-8df1-4980-bef9-26955f43c99c" />
+<img width="1320" height="757" alt="hma mou" src="https://github.com/user-attachments/assets/7bffab5d-4318-4d79-b7ce-ff02461af8a9" />
+<img width="1507" height="847" alt="Investment Tracker PBI Dashboard" src="https://github.com/user-attachments/assets/f01b5bcd-08bd-42e2-bcc9-875a850b822e" />
+<img width="1437" height="804" alt="shuttle HU" src="https://github.com/user-attachments/assets/7c1d6429-cd66-4888-b484-dc5d60f62886" />
+<img width="1457" height="857" alt="KPI_FINANCE" src="https://github.com/user-attachments/assets/2a7dd0d9-ac78-44cd-b68e-79e15948f3d5" />
+
+
