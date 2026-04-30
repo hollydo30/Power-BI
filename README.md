@@ -1,6 +1,5 @@
 <img width="1320" height="757" alt="hma mou" src="https://github.com/user-attachments/assets/7bffab5d-4318-4d79-b7ce-ff02461af8a9" />
 
-<br>
 <img width="1507" height="847" alt="Investment Tracker PBI Dashboard" src="https://github.com/user-attachments/assets/f01b5bcd-08bd-42e2-bcc9-875a850b822e" />
 
 <br>
